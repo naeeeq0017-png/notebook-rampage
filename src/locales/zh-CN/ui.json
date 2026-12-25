@@ -1,0 +1,113 @@
+{
+  "gameTitle": "草稿本大暴走",
+  "gameSubtitle": "方格本上的课间割草",
+  "tabs": {
+    "start": "开始暴走",
+    "meta": "小红花工坊",
+    "ach": "荣誉墙"
+  },
+  "buttons": {
+    "play": "开始暴走",
+    "again": "错题重做",
+    "endless": "补考模式",
+    "takeAll": "全都要",
+    "reroll": "换一批",
+    "heal": "买药回血",
+    "lock": "订住不换",
+    "unlock": "松开",
+    "buy": "买下",
+    "dash": "冲刺",
+    "ult": "放学倒计",
+    "revive": "满血复活",
+    "chestClaim": "全收下",
+    "chestSkip": "跳过动画",
+    "nextWave": "下一波",
+    "confirm": "确认",
+    "cancel": "算了",
+    "reset": "重置工坊",
+    "pause": "暂停",
+    "resume": "继续",
+    "menu": "菜单",
+    "fullscreen": "全屏",
+    "soundOn": "音效",
+    "soundOff": "静音",
+    "bgmOn": "音乐",
+    "bgmOff": "关音乐",
+    "back": "返回"
+  },
+  "hud": {
+    "hp": "生命",
+    "level": "等级",
+    "coin": "金币",
+    "flower": "小红花",
+    "kills": "击杀",
+    "wave": "波次",
+    "xp": "经验",
+    "streak": "连杀",
+    "diff": "难度",
+    "boss": "首领"
+  },
+  "banners": {
+    "waveStart": "下课！开冲！",
+    "firstWave": "冲过旧蓝线，打叉炸怪",
+    "eliteWave": "查卷的来了",
+    "twinWave": "课代表双子登场",
+    "boxWave": "纸箱王收卷！",
+    "endlessWave": "补考继续",
+    "victory": "一百分，放学！",
+    "defeat": "这局先放学",
+    "endlessOpen": "补考模式开启"
+  },
+  "streakMarks": {
+    "streak30": "阅!",
+    "streak80": "满分!!",
+    "streak150": "保送!!"
+  },
+  "tips": {
+    "tankStun": "橡皮擦卡住了，冲过去弹屑！",
+    "bossTape": "横冲割断黄胶带！",
+    "twinAppear": "课代表双子来了，先躲红笔！",
+    "lowHp": "残血快闪！",
+    "shooterAim": "虚线瞄准，别停下来！",
+    "bomberBoom": "史莱姆要爆，别站白块上",
+    "whitePatch": "白块挡笔，冲刺揭掉它",
+    "eliteSpawn": "小组长来了，掉盲盒文具袋",
+    "bossCore": "割断胶带露了芯，快打！",
+    "crossHint": "斜穿旧蓝线才能盖红叉"
+  },
+  "shop": {
+    "title": "课间小卖部",
+    "gold": "金币",
+    "route": "选下一条路",
+    "full": "货架满了",
+    "sold": "已买走",
+    "locked": "订住了",
+    "healFull": "血满了",
+    "pactTag": "血契：扣{hp}血",
+    "pactBuy": "扣{hp}血",
+    "pactConfirm": "签字就扣{hp}血，遗物归你",
+    "pactWarn": "血量不够就别签字"
+  },
+  "levelUp": {
+    "title": "升级，选一张",
+    "subtitle": "点卡或按 1 2 3",
+    "synergy": "羁绊激活",
+    "evoReady": "可以觉醒"
+  },
+  "chest": {
+    "title": "盲盒文具袋",
+    "scratch": "刮开看看开出了啥",
+    "fakeEmpty": "谢谢惠顾……骗你的，老板请你再来一发！",
+    "fakeEmptyTag": "假空奖保底"
+  },
+  "examEntry": {
+    "title": "随堂测验",
+    "hint": "打完收卷，老师打分"
+  },
+  "toasts": {
+    "achUnlock": "成就到手",
+    "newWeapon": "捡到新武器",
+    "relicGet": "文具盒奇物到手",
+    "bagGet": "盲盒到手"
+  }
+}

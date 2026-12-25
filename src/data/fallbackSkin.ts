@@ -15,10 +15,11 @@ try{await image.decode();sheets[k]=image}catch{/* Hand drawn fallback remains av
 }))
 }
 export function paper(c:Pen){return sheets.paper?c.createPattern(sheets.paper,'repeat'):null}
+const shopIcon:Record<string,string>={'shop.m_atk':'meta.atk','shop.m_spd':'passive.haste','shop.m_crit':'passive.might','shop.m_area':'weapon.laser','shop.m_armor':'meta.hp','shop.m_ult':'relic.chrono'}
 export function draw(c:Pen,key:string,x:number,y:number,w:number,h=w){
 const group=/^(hero|enemy|prop)\./.test(key)?'sprites':'icons'
 const frames:Record<string,Frame|undefined>|undefined=group==='icons'?icons?.frames:skin?.frames
-const f=frames?.[key],sheet=sheets[group]
+const f=frames?.[shopIcon[key]||key],sheet=sheets[group]
 if(sheet&&f){c.drawImage(sheet,f.x,f.y,f.w,f.h,x-w/2,y-h/2,w,h);return}
 if(key==='hero.ranger'&&sheets.plane){c.drawImage(sheets.plane,x-w/2,y-h/2,w,h);return}
 if(!cache.has(key)){

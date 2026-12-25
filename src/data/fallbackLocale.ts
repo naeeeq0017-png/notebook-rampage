@@ -27,7 +27,7 @@ else if(v&&typeof v==='object')flatten(v as Record<string,unknown>,prefix+k+'.',
 }
 return result
 }
-const captions=['下课，开冲！','火力加满！','阅！','直接保送！','草稿着火啦！','课代表查卷！','纸箱王收卷！','转盘拉满！','残血快闪！','一百分，放学！']
+const captions=['下课，开冲！','火力加满！','满分连杀！','直接保送！','草稿着火啦！','课代表查卷！','纸箱王收卷！','转盘拉满！','残血快闪！','一百分，放学！']
 export function locale(raw:CatalogFile={},ui={},exam={},audio={}):LocaleBundle{
 const result={} as Record<Key,Card>
 for(const k of Object.keys(catalog) as Group[])catalog[k].forEach((id,i)=>{

@@ -1,0 +1,60 @@
+{
+  "title": "《草稿本大暴走》随堂测验",
+  "subject": "科目：割草复习课",
+  "klass": "班级：三年二班",
+  "nameLine": "姓名",
+  "idLine": "学号",
+  "parentSign": "家长签字",
+  "parentHint": "签名即认，概不退货",
+  "teacherLine": "批卷老师",
+  "stamps": {
+    "S": {
+      "stamp": "100 分",
+      "subStamp": "准予放学",
+      "comment": "这题你抄的吧"
+    },
+    "A": {
+      "stamp": "98 分",
+      "subStamp": "差两分怪你",
+      "comment": "手别抖就行"
+    },
+    "B": {
+      "stamp": "85 分",
+      "subStamp": "还行吧",
+      "comment": "回去多练两遍"
+    },
+    "C": {
+      "stamp": "家长签字",
+      "subStamp": "叫家长来",
+      "comment": "最近状态不对"
+    },
+    "F": {
+      "stamp": "罚抄十遍",
+      "subStamp": "重写一遍",
+      "comment": "明天交检讨书"
+    }
+  },
+  "comments": {
+    "highStreak": "上课就知道突突突",
+    "noEvo": "装备都不会配",
+    "fullHpWin": "一滴血没掉，抄的吧",
+    "instantDeath": "退步明显",
+    "rich": "钱是攒了，命呢",
+    "endless": "补考还挺上头",
+    "fewKills": "枪法再练练",
+    "bossKill": "纸箱王被你订平了",
+    "slowWin": "磨磨蹭蹭总算过了",
+    "default": "下次别迟到"
+  },
+  "selfCriticism": {
+    "chaser": "我在第{wave}波被{killer}活活爬满，{kills}个怪没白打，下次先跑一圈再回头。",
+    "dasher": "我在第{wave}波被{killer}一下撞飞，{kills}个怪垫背，下次听见风声就闪。",
+    "bomber": "我在第{wave}波踩上{killer}留的白块，{kills}个怪白打了，下次绕开那滩涂改液。",
+    "shooter": "我在第{wave}波被{killer}点红叉点死，{kills}个怪白打，下次先拔掉它。",
+    "tank": "我在第{wave}波被{killer}慢慢擦掉，{kills}个怪白打，下次绕后背打它。",
+    "elite": "我在第{wave}波没打过{killer}，{kills}个怪白刷，下次先清词缀再领盲盒。",
+    "twin": "我在第{wave}波被{killer}左右夹击，{kills}个怪白打，下次先躲红笔再收作业。",
+    "boss": "我在第{wave}波被{killer}卷进胶带，{kills}个怪白打，下次横冲割断它。",
+    "default": "我在第{wave}波被{killer}抬走，{kills}个怪白打，下次早点交卷不磨蹭。"
+  }
+}

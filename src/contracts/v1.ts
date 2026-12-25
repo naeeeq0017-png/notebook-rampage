@@ -32,5 +32,5 @@ export type Voice=typeof voices[number]
 export type Frame={x:number,y:number,w:number,h:number,anchor?:[number,number]}
 export type SkinSprites={version:1,atlas:string,paperTile:string,frames:Record<Exclude<typeof sprites[number],'hero.berserker_short'>,Frame>&{'hero.berserker_short'?:Frame}}
 export type SkinIcons={version:1,atlas:string,frames:Record<typeof icons[number],Frame>}
-export type Card={name:string,desc:string}
+export type Card={name:string,desc:string,descs?:string[],hook?:string,unlockTxt?:string}
 export type LocaleBundle={catalog:Record<Key,Card>,ui:Record<string,string>,exam:Record<string,string>,audio:Record<Voice,string>}

@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "atlas": "art/sprites-atlas.png",
+  "paperTile": "art/paper-tile.jpg",
+  "frames": {
+    "hero.ranger": {
+      "x": 608,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.blade": {
+      "x": 208,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.storm": {
+      "x": 808,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.queen": {
+      "x": 408,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.berserker": {
+      "x": 1192,
+      "y": 8,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.berserker_short": {
+      "x": 8,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "hero.tycoon": {
+      "x": 1008,
+      "y": 336,
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.chaser": {
+      "x": 144,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.dasher": {
+      "x": 280,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.bomber": {
+      "x": 1208,
+      "y": 336,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.shooter": {
+      "x": 552,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.tank": {
+      "x": 688,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.elite": {
+      "x": 416,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.twin_red": {
+      "x": 928,
+      "y": 8,
+      "w": 256,
+      "h": 256,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.twin_blue": {
+      "x": 664,
+      "y": 8,
+      "w": 256,
+      "h": 256,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.boss_body": {
+      "x": 8,
+      "y": 8,
+      "w": 320,
+      "h": 320,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.boss_body_broken": {
+      "x": 336,
+      "y": 8,
+      "w": 320,
+      "h": 320,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.boss_core": {
+      "x": 8,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.boss_tape_head": {
+      "x": 1096,
+      "y": 536,
+      "w": 128,
+      "h": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "enemy.boss_tape_strip": {
+      "x": 288,
+      "y": 672,
+      "w": 128,
+      "h": 48,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.eraser_shaving": {
+      "x": 216,
+      "y": 672,
+      "w": 64,
+      "h": 64,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.whiteout_patch": {
+      "x": 112,
+      "y": 672,
+      "w": 96,
+      "h": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.red_stamp_ring": {
+      "x": 960,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.ink_barrel": {
+      "x": 1232,
+      "y": 536,
+      "w": 96,
+      "h": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.blackboard_zone": {
+      "x": 824,
+      "y": 536,
+      "w": 128,
+      "h": 128,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    "prop.lucky_bag": {
+      "x": 8,
+      "y": 672,
+      "w": 96,
+      "h": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "name": "notebook-rampage-doodle",
+  "grid": {
+    "cellPx": 32,
+    "worldCols": 56,
+    "worldRows": 36,
+    "worldWidth": 1792,
+    "worldHeight": 1152,
+    "paperTile": "art/paper-tile.jpg",
+    "paperTileSize": 512,
+    "marginLineOffsetCols": 3,
+    "marginDoubleGapPx": 4
+  },
+  "palette": {
+    "paperBase": "#F4EDDE",
+    "paperBright": "#FAF8F2",
+    "paperDark": "#E8DFC8",
+    "gridLine": "#B5CFD9",
+    "marginRed": "#DF8A8A",
+    "inkPrimary": "#1F2A48",
+    "inkBlue": "#3B5284",
+    "inkRed": "#CE3B34",
+    "highlighterYellow": "#F2E44C",
+    "pencilGreen": "#3F8E5B",
+    "eraserPink": "#D86875",
+    "graphiteGray": "#5C626E",
+    "stapleMetal": "#6B7280",
+    "whiteoutWhite": "#F7F9FB",
+    "whiteoutShadow": "#9BAAC0"
+  },
+  "stickyNotes": {
+    "common": {
+      "bg": "#FFF3A8",
+      "border": "#1F2A48",
+      "tape": "rgba(242, 228, 76, 0.72)",
+      "fold": "#E6D47A"
+    },
+    "rare": {
+      "bg": "#FFD6DA",
+      "border": "#1F2A48",
+      "tape": "rgba(242, 228, 76, 0.76)",
+      "fold": "#E5B2B8"
+    },
+    "epic": {
+      "bg": "#D6F5E3",
+      "border": "#1F2A48",
+      "tape": "rgba(242, 228, 76, 0.78)",
+      "fold": "#AEDBBF"
+    },
+    "shadowOffsetPx": [3, 3],
+    "shadowColor": "#1F2A48",
+    "tiltDegRange": [-1.5, 1.5]
+  },
+  "grading": {
+    "inkColor": "#CE3B34",
+    "stampBg": "rgba(206, 59, 52, 0.08)",
+    "stampBorderWidth": 3,
+    "scoreTiltDeg": -8,
+    "streakTiers": [30, 80, 150],
+    "streakFadeMs": 250,
+    "apologyNoteTiltDeg": 4,
+    "apologyNoteBg": "#FFF3A8"
+  },
+  "paperEffects": {
+    "boilFps": 8,
+    "boilRotateDeg": 1.5,
+    "boilScaleJitter": 0.02,
+    "spriteShadowOffsetPx": [3, 4],
+    "spriteShadowColor": "rgba(92, 98, 110, 0.24)",
+    "blueTrailColor": "#3B5284",
+    "blueTrailWidth": 2.5,
+    "redCrossColor": "#CE3B34",
+    "redCrossWidth": 4,
+    "warningDashColor": "#CE3B34",
+    "tapeWarningColor": "rgba(242, 228, 76, 0.65)",
+    "noBlurBackdrop": true,
+    "noNeonGlow": true,
+    "noSystemEmoji": true
+  },
+  "typography": {
+    "display": "\"STKaiti\", \"KaiTi\", \"Comic Sans MS\", cursive, sans-serif",
+    "body": "\"PingFang SC\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif",
+    "mono": "\"JetBrains Mono\", \"Consolas\", monospace"
+  }
+}

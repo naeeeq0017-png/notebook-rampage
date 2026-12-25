@@ -53,7 +53,6 @@ busy=false;ui.inert=false
 if(g===game&&g.phase===expected&&result==='granted'){
 if(slot==='second_chance_revive'&&!g.revived)g.revive()
 if(slot==='level_take_all')g.choose(-1)
-if(slot==='shop_gold_boost'&&!g.shopGift){g.shopGift=true;g.gold+=45}
 }else if(result!=='granted'){
 const note=document.createElement('p');note.textContent='未获得奖励，请稍后重试'
 ui.querySelector('footer')?.after(note);audio.pause(document.hidden);return
@@ -88,15 +87,12 @@ case 'endless':g.won=false;g.openShop();break
 case 'pick':g.choose(i);break
 case 'reroll':g.reroll();break
 case 'take':return void reward(g,'level_take_all')
-case 'gold':return void reward(g,'shop_gold_boost')
+case 'loan':g.takeLoan();break
 case 'revive':return void reward(g,'second_chance_revive')
 case 'claim':g.claim();break
 case 'buy':g.buy(i);break
 case 'lock':g.offers[i].locked=!g.offers[i].locked;audio.emit('staple');break
-case 'heal':{
-const n=Math.round(12*g.discount)
-if(!g.shopHeal&&g.gold>=n){g.gold-=n;g.heal(40);g.shopHeal=true}
-break}
+case 'heal':g.buyHeal();break
 case 'route':g.wave++;g.start(g.paths[i]);break
 case 'dash':dash();return
 case 'ult':g.ultimate();return
@@ -141,7 +137,7 @@ if(phase==='play'){
 if(e.code==='Space'||e.code==='ShiftLeft')dash()
 if(e.code==='KeyE'||e.code==='KeyQ')game?.ultimate()
 }
-if(phase==='draft'&&/^[123]$/.test(e.key))act('pick:'+(Number(e.key)-1))
+if(phase==='draft'&&/^[1234]$/.test(e.key))act('pick:'+(Number(e.key)-1))
 })
 window.addEventListener('keyup',e=>keys.delete(e.code))
 window.addEventListener('resize',()=>{board.resize();board.paint(game)})

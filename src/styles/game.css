@@ -52,7 +52,16 @@ h1 span:before,.rule b:before{content:'';position:absolute;inset:64% -5% 1%;back
 .heroes .picked strong{color:var(--red);border-bottom:2px solid var(--red)}
 .heroes i{position:absolute;color:var(--red);border:2px solid;padding:2px 4px;background:#fff3d8;transform:rotate(-14deg);font:700 18px var(--hand)}
 .heroes .locked{cursor:pointer}
-.heroInfo{min-height:55px;justify-content:center;margin:5px 0 14px;border-bottom:2px dashed var(--blue)}
+.heroInfo{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:64px;justify-content:center;margin:8px 0 14px;padding:8px 12px 10px;border-bottom:2px dashed var(--blue);background:#faf8f2c8;border-radius:6px}
+.heroHead{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
+.heroHead small{color:var(--blue)}
+.unlockTag{font-style:normal;font-size:13px;color:var(--red);background:#ffe3e5;border:1.5px dashed var(--red);padding:1px 7px;border-radius:4px}
+.traits{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 14px;font-size:14px;line-height:1.4}
+.traits .pro,.miniTraits .pro{color:#1d6b3c;background:#e4f7ea;border:1.5px solid #3f8e5b;border-radius:5px;padding:2px 8px;font-style:normal}
+.traits .con,.miniTraits .con{color:#a92622;background:#ffe7e8;border:1.5px solid #ce3b34;border-radius:5px;padding:2px 8px;font-style:normal}
+.traits b{font-weight:900;margin-right:2px}
+.miniTraits{display:flex;flex-direction:column;gap:4px;width:100%;font-size:12px;line-height:1.3;min-height:3.2em;justify-content:center}
+.miniTraits em{display:block;padding:2px 5px}
 .launch .rule{margin-bottom:8px}
 .launch small{color:var(--blue);margin-top:9px}
 .diff button{font:700 18px var(--hand);padding:6px 11px}
@@ -67,7 +76,14 @@ h1 span:before,.rule b:before{content:'';position:absolute;inset:64% -5% 1%;back
 h2{font:bold 32px var(--hand)}
 h2 small{font:700 18px var(--hand);color:var(--red)}
 h3{font:700 21px var(--hand);margin-top:18px}
-.grid{grid-template-columns:repeat(3,1fr);margin-top:27px}
+.grid{grid-template-columns:repeat(3,1fr);margin-top:22px}
+.grid.four{grid-template-columns:repeat(4,1fr);gap:12px}
+.shopMeta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 10px;margin:-8px 0 10px;font-size:13px}
+.shopMeta span{background:#efe7d2;border:1.5px solid var(--blue);color:var(--ink);padding:2px 8px;border-radius:4px}
+.offers .note.cursed{background:#fff0f1;border:2.5px dashed var(--red);box-shadow:3px 4px var(--red)}
+.offers .note.cursed .cursedBadge{color:#fff;background:var(--red);padding:1px 7px;border-radius:4px;font-size:13px}
+.offers .note.bloodCard{border-color:#9e1d19}
+.loanBtn{background:#ffe9d1;border-color:var(--red);color:#8f1f1b}
 .grid .note span,.offers .note span{min-height:2.9em}
 footer,.routes{justify-content:center;flex-wrap:wrap;margin-top:22px}
 footer button,.routes button{min-height:42px}
@@ -110,6 +126,10 @@ footer button,.routes button{min-height:42px}
 .health>div{background:#dad7cf;width:110px}
 #hp{background:var(--red);height:10px}
 #xp{background:var(--blue);height:5px;margin-top:3px}
+.counts .pill{font-size:13px;padding:1px 6px;border:1.5px solid var(--ink);border-radius:4px;background:#fff3a8}
+.counts .pill.shield{background:#d6f5e3;border-color:#2c7a4b;color:#1d6b3c}
+.counts .pill.chain{background:#ffd6da;border-color:var(--red);color:var(--red)}
+.slotsLine{font-size:12px;color:var(--blue);margin-top:2px;letter-spacing:.3px}
 #wave{left:50%;transform:translateX(-50%) rotate(1.4deg);white-space:nowrap;font-size:18px}
 #pause{top:max(14px,env(safe-area-inset-top));right:14px}
 #streak{right:16px;top:74px;transform:rotate(-8deg);font:bold 26px var(--hand);color:var(--red);border-bottom:4px double}
@@ -130,10 +150,10 @@ nav{padding-bottom:9px;gap:5px}.record,.controls{gap:4px}.controls button,nav bu
 header{height:clamp(108px,17vh,145px);padding-left:0}.brand em{font-size:10px;letter-spacing:1px}.lede{font-size:13px;letter-spacing:0}.trail{width:40%;top:8px}.plane{width:27%;right:3%}.plane canvas{max-height:105px}h1{font-size:10.2vw;letter-spacing:-.06em;-webkit-text-stroke:.3px}
 .rule{margin-bottom:14px}.rule b{font-size:17px}.rule span,.keys,.launch small{font-size:11px}
 .heroes{grid-template-columns:repeat(3,1fr);gap:14px 10px}.heroes .note{padding:6px 1px;gap:1px}.heroes canvas{max-height:clamp(47px,8vh,72px)}.note:before{height:12px;top:-6px}.heroes i{font-size:14px}
-.heroInfo{font-size:12px;min-height:40px;gap:4px;margin-bottom:9px}.heroInfo b{white-space:nowrap;font-size:12px}.heroInfo canvas{max-width:22px}
+.heroInfo{font-size:12px;min-height:46px;gap:4px;margin-bottom:9px;padding:6px 6px 8px}.heroInfo b{white-space:nowrap;font-size:12px}.heroInfo canvas{max-width:22px}.traits{font-size:11px;gap:4px}.traits .pro,.traits .con{padding:2px 5px}.shopMeta{font-size:11px;gap:4px;margin:-4px 0 6px}.shopMeta span{padding:1px 5px}.slotsLine{font-size:10px}.counts .pill{font-size:10px;padding:0 4px}
 .launch{display:block;text-align:center}.launch .rule{justify-content:center}.diff{justify-content:center;gap:6px}.diff button{font-size:15px;padding:6px 7px}.start{display:block;margin:11px auto 0;padding:8px 27px}.start span{border-left-width:13px;border-block-width:8px}
 .keys{font-size:0;margin-top:15px}.keys:after{content:'拖动走位　/　自动开火　/　冲刺斜穿旧蓝线';font-size:12px}
-.grid,.offers{grid-template-columns:repeat(2,1fr);gap:16px 10px}
+.grid,.offers,.grid.four{grid-template-columns:repeat(2,1fr);gap:16px 10px}
 .grid:has(>:last-child:nth-child(3)){grid-template-columns:1fr}
 .grid:has(>:last-child:nth-child(3)) .note{display:grid;grid-template-columns:60px 1fr;gap:3px;position:relative;padding:13px 12px}
 .grid:has(>:last-child:nth-child(3)) canvas{grid-row:1/4}

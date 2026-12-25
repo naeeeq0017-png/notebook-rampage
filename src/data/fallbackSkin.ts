@@ -15,19 +15,23 @@ try{await image.decode();sheets[k]=image}catch{/* Hand drawn fallback remains av
 }))
 }
 export function paper(c:Pen){return sheets.paper?c.createPattern(sheets.paper,'repeat'):null}
-const shopIcon:Record<string,string>={'shop.m_atk':'meta.atk','shop.m_spd':'passive.haste','shop.m_crit':'passive.might','shop.m_area':'weapon.laser','shop.m_armor':'meta.hp','shop.m_ult':'relic.chrono'}
+const iconAlias:Record<string,string>={
+'shop.m_atk':'meta.atk','shop.m_spd':'passive.haste','shop.m_crit':'passive.might','shop.m_area':'weapon.laser','shop.m_armor':'meta.hp','shop.m_ult':'relic.chrono',
+'cursed.gaokao':'meta.atk','cursed.cheat':'ui.dice','cursed.broken_pen':'relic.critEye','cursed.red_scribble':'weapon.lightning','cursed.early_submit':'route.overclk','cursed.borrow_eraser':'passive.boots'
+}
 export function draw(c:Pen,key:string,x:number,y:number,w:number,h=w){
-const group=/^(hero|enemy|prop)\./.test(key)?'sprites':'icons'
+const mapped=iconAlias[key]||key
+const group=/^(hero|enemy|prop)\./.test(mapped)?'sprites':'icons'
 const frames:Record<string,Frame|undefined>|undefined=group==='icons'?icons?.frames:skin?.frames
-const f=frames?.[shopIcon[key]||key],sheet=sheets[group]
+const f=frames?.[mapped],sheet=sheets[group]
 if(sheet&&f){c.drawImage(sheet,f.x,f.y,f.w,f.h,x-w/2,y-h/2,w,h);return}
 if(key==='hero.ranger'&&sheets.plane){c.drawImage(sheets.plane,x-w/2,y-h/2,w,h);return}
-if(!cache.has(key)){
+if(!cache.has(mapped)){
 const canvas=document.createElement('canvas');canvas.width=canvas.height=192
-const pen=canvas.getContext('2d')!;pen.scale(1.92,1.92);sketch(pen,key)
-cache.set(key,canvas)
+const pen=canvas.getContext('2d')!;pen.scale(1.92,1.92);sketch(pen,mapped)
+cache.set(mapped,canvas)
 }
-c.drawImage(cache.get(key)!,x-w/2,y-h/2,w,h)
+c.drawImage(cache.get(mapped)!,x-w/2,y-h/2,w,h)
 }
 function sketch(c:Pen,key:string){
 c.lineJoin='round';c.lineCap='round'

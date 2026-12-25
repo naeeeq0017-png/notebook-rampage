@@ -8,13 +8,14 @@ white=new Uint16Array(cols*rows)
 patches:Patch[]=[]
 draw(a:Point,b:Point,t:number){if(dist(a,b)>0.001)this.ink.push({a:xy(a),b:xy(b),t})}
 active(p:Point,t:number){const i=index(p);return !this.white[i]&&this.erased[i]<t}
-tick(now:number){
-while(this.ink.length&&now-this.ink[0].t>=2)this.ink.shift()
+isWhite(p:Point){return this.white[index(p)]>0}
+tick(now:number,ttl=2){
+while(this.ink.length&&now-this.ink[0].t>=ttl)this.ink.shift()
 for(const p of [...this.patches])if(now>=p.end)this.peel(p)
 }
-cross(a:Point,b:Point,t:number){
+cross(a:Point,b:Point,t:number,ttl=2){
 for(const l of this.ink){
-if(t-l.t<0.35||t-l.t>=2)continue
+if(t-l.t<0.35||t-l.t>=ttl)continue
 const point=crossing(a,b,l.a,l.b)
 if(point&&this.active(point,l.t))return point
 }
@@ -42,9 +43,15 @@ private peel(p:Patch){
 for(const i of p.cells)this.white[i]--
 this.patches.splice(this.patches.indexOf(p),1)
 }
-reveal(p:Point){
+reveal(p:Point,r=0){
+if(r<=0){
 if(!this.white[index(p)])return []
 const targets=this.patches.filter(patch=>patch.cells.includes(index(p)))
+for(const patch of targets)this.peel(patch)
+return targets
+}
+const reach=r+tile*1.5
+const targets=this.patches.filter(patch=>dist(patch,p)<=reach||patch.cells.includes(index(p)))
 for(const patch of targets)this.peel(patch)
 return targets
 }

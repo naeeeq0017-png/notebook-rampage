@@ -44,7 +44,10 @@
     "fewKills": "枪法再练练",
     "bossKill": "纸箱王被你订平了",
     "slowWin": "磨磨蹭蹭总算过了",
-    "default": "下次别迟到"
+    "default": "下次别迟到",
+    "loan": "赊账爽一时，还钱愁半天",
+    "hoarder": "钱攒成山，人没了",
+    "cursedAddict": "双刃文具也敢全拿"
   },
   "selfCriticism": {
     "chaser": "我在第{wave}波被{killer}活活爬满，{kills}个怪没白打，下次先跑一圈再回头。",

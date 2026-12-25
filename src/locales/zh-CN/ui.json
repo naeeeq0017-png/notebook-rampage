@@ -45,7 +45,12 @@
     "xp": "经验",
     "streak": "连杀",
     "diff": "难度",
-    "boss": "首领"
+    "boss": "首领",
+    "shield": "钞盾 {n}",
+    "stamp": "印章 {n}",
+    "whiteoutWarn": "涂改液卡壳！冲刺揭飞！",
+    "crossChain": "连叉×{mult}",
+    "bossShield": "胶带护盾！横冲割断！"
   },
   "banners": {
     "waveStart": "下课！开冲！",
@@ -62,6 +67,24 @@
     "streak30": "阅!",
     "streak80": "满分!!",
     "streak150": "保送!!"
+  },
+  "events": {
+    "patrol": {
+      "title": "老师巡堂",
+      "banner": "快进红圈，圈内击杀双倍掉奖"
+    },
+    "ruler": {
+      "title": "三角尺压境",
+      "banner": "看红虚线，冲刺穿过格尺"
+    },
+    "dictation": {
+      "title": "突击听写",
+      "banner": "限时抢黑板，掉觉醒印章"
+    },
+    "rush": {
+      "title": "课间暴走潮",
+      "banner": "找阵型缺口，别硬撞"
+    }
   },
   "tips": {
     "tankStun": "橡皮擦卡住了，冲过去弹屑！",
@@ -86,7 +109,17 @@
     "pactTag": "血契：扣{hp}血",
     "pactBuy": "扣{hp}血",
     "pactConfirm": "签字就扣{hp}血，遗物归你",
-    "pactWarn": "血量不够就别签字"
+    "pactWarn": "血量不够就别签字",
+    "loanBtn": "赊账+50金",
+    "loanTag": "下波扣还65金",
+    "slotsFmt": "武{w}/{wm} 被{p}/{pm} 遗{r}/{rm}",
+    "stampLabel": "印章 {n}",
+    "evoNeed": "需激活羁绊或耗1印章",
+    "evoReady": "可觉醒超武",
+    "cursedTag": "双刃文具",
+    "soldCap": "已购满",
+    "noHeal": "秃铅笔禁回血",
+    "inflationNote": "物价×{mult}"
   },
   "levelUp": {
     "title": "升级，选一张",
